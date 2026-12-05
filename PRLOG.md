@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - chore-pass cargo audit, toolkit 8.1.1(pr [#188])
 - docs-add CLAUDE.md agent guidance(pr [#189])
+- chore-add verify-signatures policy(pr [#190])
 
 ## [0.3.4] - 2026-10-26
 
@@ -546,6 +547,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#183]: https://github.com/jerus-org/wpsr/pull/183
 [#188]: https://github.com/jerus-org/wpsr/pull/188
 [#189]: https://github.com/jerus-org/wpsr/pull/189
+[#190]: https://github.com/jerus-org/wpsr/pull/190
 [Unreleased]: https://github.com/jerus-org/wpsr/compare/v0.3.4...HEAD
 [0.3.4]: https://github.com/jerus-org/wpsr/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/jerus-org/wpsr/compare/v0.3.2...v0.3.3
