@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- chore-pass cargo audit, toolkit 8.1.1(pr [#188])
+
 ## [0.3.4] - 2026-10-26
 
 ### Fixed
@@ -537,6 +543,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#181]: https://github.com/jerus-org/wpsr/pull/181
 [#182]: https://github.com/jerus-org/wpsr/pull/182
 [#183]: https://github.com/jerus-org/wpsr/pull/183
+[#188]: https://github.com/jerus-org/wpsr/pull/188
+[Unreleased]: https://github.com/jerus-org/wpsr/compare/v0.3.4...HEAD
 [0.3.4]: https://github.com/jerus-org/wpsr/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/jerus-org/wpsr/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/jerus-org/wpsr/compare/v0.3.1...v0.3.2
