@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - deps: update rust crate clap to 4.6.10(pr [#184])
+- deps: update rust crate log to 0.4.35(pr [#185])
 
 ## [0.3.4] - 2026-10-26
 
@@ -553,6 +554,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#189]: https://github.com/jerus-org/wpsr/pull/189
 [#190]: https://github.com/jerus-org/wpsr/pull/190
 [#184]: https://github.com/jerus-org/wpsr/pull/184
+[#185]: https://github.com/jerus-org/wpsr/pull/185
 [Unreleased]: https://github.com/jerus-org/wpsr/compare/v0.3.4...HEAD
 [0.3.4]: https://github.com/jerus-org/wpsr/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/jerus-org/wpsr/compare/v0.3.2...v0.3.3
