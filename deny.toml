@@ -15,6 +15,13 @@ ignore = [
     # trycmd no longer depends on humantime.
     { id = "RUSTSEC-2026-0542", reason = "humantime is unmaintained; dev-dependency only, via trycmd" },
 ]
+db-path = "~/.cargo/advisory-db"
+db-urls = ["https://github.com/rustsec/advisory-db"]
+# Vulnerabilities are always denied by cargo-deny. unmaintained/unsound are
+# scope selectors ("all" | "workspace" | "transitive" | "none"); "all" checks
+# every crate in the graph and reports them as warnings.
+unmaintained = "all"
+yanked = "warn"
 
 # This section is considered when running `cargo deny check licenses`
 # More documentation for the licenses section can be found here:
@@ -25,14 +32,8 @@ ignore = [
 # [possible values: any SPDX 3.11 short identifier (+ optional exception)].
 allow = [
     "Apache-2.0",
-    "BSD-3-Clause",
-    "BSL-1.0",
     "MIT",
-    "Zlib",
-    "MPL-2.0",
     "Unicode-3.0",
-    "ISC",
-    "CDLA-Permissive-2.0",
 ]
 # The confidence threshold for detecting a license from license text.
 # The higher the value, the more closely the license text must be to the
@@ -51,6 +52,12 @@ deny = [
     # end range due to https://github.com/serde-rs/serde/pull/2590
     { name = "serde_derive", version = ">1.0.171, <1.0.185" },
 ]
+wildcards = "allow"
+
+[sources]
+unknown-registry = "warn"
+unknown-git = "warn"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
 
 [[licenses.clarify]]
 name = "ring"
