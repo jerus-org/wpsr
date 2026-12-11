@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore-pass cargo audit, toolkit 8.1.1(pr [#188])
 - docs-add CLAUDE.md agent guidance(pr [#189])
 - chore-add verify-signatures policy(pr [#190])
+- chore-Adopt jci-audit(pr #194)
 
 ### Fixed
 
