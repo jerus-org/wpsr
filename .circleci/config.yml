@@ -8,6 +8,7 @@ parameters:
 orbs:
   toolkit: jerus-org/circleci-toolkit@8.1.1
 
+  jci-audit: jerus-org/jci-audit@0.1.25
 workflows:
   validation:
     jobs:
@@ -69,3 +70,12 @@ workflows:
                 - main
           requires:
             - security with sonarcloud
+      # >>> jci-audit wire-ci (managed — edits overwritten by re-running 'jci-audit wire-ci')
+      - jci-audit/check_ci_wiring
+      # <<< jci-audit wire-ci
+      # >>> jci-audit wire-ci (managed — edits overwritten by re-running 'jci-audit wire-ci')
+      - jci-audit/check:
+          deny_unused_licenses: true
+          deny_stale_exceptions: true
+          deny_stale_notices: true
+      # <<< jci-audit wire-ci
