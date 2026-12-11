@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs-add CLAUDE.md agent guidance(pr [#189])
 - chore-add verify-signatures policy(pr [#190])
 - chore-Adopt jci-audit(pr #194)
+- chore-fail verify job on external contributors(pr [#195])
 
 ### Fixed
 
@@ -562,6 +563,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#186]: https://github.com/jerus-org/wpsr/pull/186
 [#193]: https://github.com/jerus-org/wpsr/pull/193
 [#192]: https://github.com/jerus-org/wpsr/pull/192
+[#195]: https://github.com/jerus-org/wpsr/pull/195
 [Unreleased]: https://github.com/jerus-org/wpsr/compare/v0.3.4...HEAD
 [0.3.4]: https://github.com/jerus-org/wpsr/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/jerus-org/wpsr/compare/v0.3.2...v0.3.3
