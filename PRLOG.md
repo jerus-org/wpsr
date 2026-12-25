@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - deps: update tracing packages(pr [#200])
 - deps: update dependency toolkit to v8.1.3(pr [#197])
 - deps: update rust crate rand_chacha to 0.10.1(pr [#198])
+- deps: update rust crate thiserror to 2.0.24(pr [#199])
 
 ## [0.3.4] - 2026-10-26
 
@@ -572,6 +573,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#200]: https://github.com/jerus-org/wpsr/pull/200
 [#197]: https://github.com/jerus-org/wpsr/pull/197
 [#198]: https://github.com/jerus-org/wpsr/pull/198
+[#199]: https://github.com/jerus-org/wpsr/pull/199
 [Unreleased]: https://github.com/jerus-org/wpsr/compare/v0.3.4...HEAD
 [0.3.4]: https://github.com/jerus-org/wpsr/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/jerus-org/wpsr/compare/v0.3.2...v0.3.3
